@@ -1,0 +1,218 @@
+{
+  "entities": {
+    "HomepageSettings": {
+      "title": "HomepageSettings",
+      "description": "Global CMS settings for SeaGrow website",
+      "type": "object",
+      "properties": {
+        "heroTitle": { "type": "string" },
+        "heroSubtitle": { "type": "string" },
+        "ctaTextPrimary": { "type": "string" },
+        "ctaTextSecondary": { "type": "string" },
+        "philosophyTagline": { "type": "string" },
+        "philosophySea": { "type": "string" },
+        "philosophyGrowPlant": { "type": "string" },
+        "philosophyGrowDevelop": { "type": "string" },
+        "contactEmail": { "type": "string" },
+        "contactInstagram": { "type": "string" },
+        "contactWhatsapp": { "type": "string" },
+        "contactAddress": { "type": "string" },
+        "brandName": { "type": "string" },
+        "brandSubtitle": { "type": "string" },
+        "logoImageUrl": { "type": "string" },
+        "heroImageUrl": { "type": "string" },
+        "showHeroImage": { "type": "boolean" },
+        "heroBgImageUrl": { "type": "string" },
+        "showHeroBgImage": { "type": "boolean" },
+        "heroBannerImages": { "type": "array" },
+        "announcement": { "type": "string" },
+        "showAnnouncement": { "type": "boolean" },
+        "buildersTitle": { "type": "string" },
+        "buildersSubtitle": { "type": "string" }
+      }
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Agro-Marine innovative product by University of Teuku Umar students",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "category": { "type": "string" },
+        "price": { "type": "number" },
+        "status": { "type": "string" },
+        "makerName": { "type": "string" },
+        "makerMajor": { "type": "string" },
+        "description": { "type": "string" },
+        "impact": { "type": "string" },
+        "origin": { "type": "string" },
+        "fundingSource": { "type": "string" },
+        "awards": { "type": "array" },
+        "badge": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "sales": { "type": "number" },
+        "views": { "type": "number" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "name", "price", "makerName"]
+    },
+    "Article": {
+      "title": "Article",
+      "description": "Educational or community content article",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "excerpt": { "type": "string" },
+        "content": { "type": "string" },
+        "category": { "type": "string" },
+        "date": { "type": "string" },
+        "author": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "readTime": { "type": "string" }
+      },
+      "required": ["id", "title", "content", "author"]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer purchase transaction record",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "customerName": { "type": "string" },
+        "customerPhone": { "type": "string" },
+        "customerAddress": { "type": "string" },
+        "paymentMethod": { "type": "string" },
+        "items": { "type": "array" },
+        "totalAmount": { "type": "number" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "customerName", "customerPhone", "items", "totalAmount"]
+    },
+    "CollaborationSubmission": {
+      "title": "CollaborationSubmission",
+      "description": "Form submission from collaboration hubs",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "org": { "type": "string" },
+        "contact": { "type": "string" },
+        "message": { "type": "string" },
+        "role": { "type": "string" },
+        "optionLabel": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "name", "org", "contact", "message", "role"]
+    },
+    "ContactSubmission": {
+      "title": "ContactSubmission",
+      "description": "General customer inquiry submission",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "message": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "name", "email", "message"]
+    },
+    "Metric": {
+      "title": "Metric",
+      "description": "An impact metric counters",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "value": { "type": "string" },
+        "label": { "type": "string" },
+        "subtext": { "type": "string" }
+      },
+      "required": ["id", "value", "label"]
+    },
+    "ValueHighlight": {
+      "title": "ValueHighlight",
+      "description": "An impact key highlight pillar",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "desc": { "type": "string" },
+        "iconName": { "type": "string" }
+      },
+      "required": ["id", "title", "desc"]
+    },
+    "Builder": {
+      "title": "Builder",
+      "description": "SeaGrow startup or system builder/developer profile",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "role": { "type": "string" },
+        "major": { "type": "string" },
+        "impact": { "type": "string" },
+        "avatarUrl": { "type": "string" }
+      },
+      "required": ["id", "name", "role", "major", "impact"]
+    },
+    "Testimonial": {
+      "title": "Testimonial",
+      "description": "Product consumer review or testimonial",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "role": { "type": "string" },
+        "text": { "type": "string" },
+        "product": { "type": "string" },
+        "rating": { "type": "number" },
+        "avatarUrl": { "type": "string" }
+      },
+      "required": ["id", "name", "text", "product", "rating"]
+    }
+  },
+  "firestore": {
+    "/settings/{settingsId}": {
+      "schema": "HomepageSettings",
+      "description": "Global UI configurations and metadata"
+    },
+    "/products/{productId}": {
+      "schema": "Product",
+      "description": "Innovative student products catalog"
+    },
+    "/articles/{articleId}": {
+      "schema": "Article",
+      "description": "SeaGrow information or news articles"
+    },
+    "/orders/{orderId}": {
+      "schema": "Order",
+      "description": "Submitted student startup marketplace orders"
+    },
+    "/collaborations/{collabId}": {
+      "schema": "CollaborationSubmission",
+      "description": "Collaboration submissions and requests"
+    },
+    "/contacts/{contactId}": {
+      "schema": "ContactSubmission",
+      "description": "Customer contact form submissions"
+    },
+    "/metrics/{metricId}": {
+      "schema": "Metric",
+      "description": "Impact quantitative metrics counter data"
+    },
+    "/highlights/{highlightId}": {
+      "schema": "ValueHighlight",
+      "description": "Value core pillars details"
+    },
+    "/builders/{builderId}": {
+      "schema": "Builder",
+      "description": "Developer and startup creator profile cards"
+    },
+    "/testimonials/{testimonialId}": {
+      "schema": "Testimonial",
+      "description": "Consumer testimonials and reviews"
+    }
+  }
+}

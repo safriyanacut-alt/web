@@ -1,0 +1,54 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 1. Settings Collection
+    match /settings/{settingsId} {
+      allow read, write: if true;
+    }
+    
+    // 2. Products Collection
+    match /products/{productId} {
+      allow read, write: if true;
+    }
+    
+    // 3. Articles Collection
+    match /articles/{articleId} {
+      allow read, write: if true;
+    }
+    
+    // 4. Orders Collection
+    match /orders/{orderId} {
+      allow read, write: if true;
+    }
+    
+    // 5. Collaborations Collection
+    match /collaborations/{collabId} {
+      allow read, write: if true;
+    }
+    
+    // 6. Contacts Collection
+    match /contacts/{contactId} {
+      allow read, write: if true;
+    }
+
+    // 7. Metrics Collection
+    match /metrics/{metricId} {
+      allow read, write: if true;
+    }
+
+    // 8. Highlights Collection
+    match /highlights/{highlightId} {
+      allow read, write: if true;
+    }
+
+    // 9. Builders Collection
+    match /builders/{builderId} {
+      allow read, write: if true;
+    }
+
+    // 10. Testimonials Collection
+    match /testimonials/{testimonialId} {
+      allow read, write: if true;
+    }
+  }
+}

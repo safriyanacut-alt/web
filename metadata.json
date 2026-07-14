@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: SeaGrow - Wadah Agro-Marine UTU",
+  "description": "Platform Marketplace dan Pemberdayaan Produk Agro-Marine Mahasiswa Universitas Teuku Umar Meulaboh dengan Live CMS Editor",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
